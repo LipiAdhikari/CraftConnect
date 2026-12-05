@@ -12,6 +12,7 @@ import {
   LayoutDashboard,
 } from "lucide-react";
 import Footer from "./Footer";
+import Logo from "../brand/Logo";
 
 const MainLayout = () => {
   const { cartItems } = useCartStore();
@@ -73,9 +74,10 @@ const MainLayout = () => {
                 to="/"
                 className="flex-shrink-0 flex items-center cursor-pointer group"
               >
-                <span className="font-bold text-2xl text-accent tracking-tighter group-hover:text-craft-800 transition-colors">
-                  CraftConnect
-                </span>
+                <Logo
+                  markClassName="h-10 w-10 transition-transform duration-300 group-hover:scale-105"
+                  wordmarkClassName="font-bold text-2xl text-accent tracking-tighter group-hover:text-craft-800 transition-colors"
+                />
               </Link>
 
               <nav className="hidden lg:flex space-x-6 text-sm font-medium text-craft-800">

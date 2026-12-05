@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Mail, Phone } from 'lucide-react';
+import Logo from '../brand/Logo';
 
 const FacebookIcon = () => (
   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -38,8 +39,11 @@ const Footer = () => {
           
           {/* Section 1: Brand */}
           <div className="space-y-4">
-            <Link to="/" className="inline-block">
-              <span className="font-extrabold text-3xl text-white tracking-tighter">CraftConnect<span className="text-accent">.</span></span>
+            <Link to="/" className="inline-block group">
+              <Logo
+                markClassName="h-11 w-11 transition-transform duration-300 group-hover:scale-105"
+                wordmarkClassName="font-extrabold text-3xl text-white tracking-tighter"
+              />
             </Link>
             <p className="text-sm font-bold text-accent uppercase tracking-wider mt-2 mb-1">
               Connecting Artisans. Preserving Heritage. Empowering Communities.

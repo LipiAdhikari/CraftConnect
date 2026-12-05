@@ -1,6 +1,7 @@
 import React from "react";
 import { Outlet, Link, useNavigate } from "react-router-dom";
 import { Package, ShoppingBag, LayoutDashboard, LogOut } from "lucide-react";
+import Logo from "../brand/Logo";
 
 const AdminLayout = () => {
   const navigate = useNavigate();
@@ -37,9 +38,10 @@ const AdminLayout = () => {
       <aside className="w-64 bg-craft-900 text-craft-50 flex flex-col">
         <div className="h-16 flex items-center px-6 border-b border-craft-800">
           <Link to="/" className="cursor-pointer group">
-            <span className="font-bold text-xl text-accent group-hover:text-white transition-colors">
-              CraftConnect
-            </span>
+            <Logo
+              markClassName="h-8 w-8 transition-transform duration-300 group-hover:scale-105"
+              wordmarkClassName="font-bold text-xl text-accent group-hover:text-white transition-colors"
+            />
           </Link>
         </div>
         <nav className="flex-1 py-6 px-4 space-y-2">
